@@ -1,0 +1,16 @@
+{
+  "name": "chai_aur_backend",
+  "version": "1.0.0",
+  "description": "first backend project",
+  "license": "ISC",
+  "author": "vivek mishra",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
